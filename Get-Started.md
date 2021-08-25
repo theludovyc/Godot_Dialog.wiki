@@ -17,7 +17,7 @@ In text field, tip "Hello =) !".
 ## Save all
 Clic on "Save" button. When it's write "Save(*)", a save is needed.
 
-## Scene
+## Scene
 Create a new scene in godot, add a node and this script on it
 ```gdscript
 var new_dialog = GDialog.start("Timeline")
