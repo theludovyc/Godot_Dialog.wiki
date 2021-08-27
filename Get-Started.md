@@ -1,4 +1,4 @@
-![a](https://wtf.roflcopter.fr/pics/gallery#emv0KojG/Ei78HsGN.png)
+![a](https://wtf.roflcopter.fr/pics/emv0KojG/Ei78HsGN.png)
 
 ## Open GDialog Editor
 Clic on GDialog button on center group.
