@@ -4,4 +4,4 @@ Welcome to the Godot_Dialog wiki!
 ![a](https://wtf.roflcopter.fr/pics/emv0KojG/Ei78HsGN.png)
 
 # Summary
-[Get Started](Get-Started)
+* [Get Started](Get-Started)
